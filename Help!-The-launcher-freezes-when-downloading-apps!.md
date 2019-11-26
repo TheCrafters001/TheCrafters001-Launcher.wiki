@@ -1,0 +1,1 @@
+This is normal. There is no proper download indicator yet. It may seem like it is frozen, but in reality, it is downloading the file from the provider. The installers for apps are located at the following location: ```C:\Launcher\Downloads\```
